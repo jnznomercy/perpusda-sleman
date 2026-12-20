@@ -16,12 +16,12 @@ Route::get('/welcome', function () {
 
 // Route untuk menampilkan nama mahasiswa
 Route::get('/nama', function () {
-    return 'Alfian Gading';
+    return 'Achmad Jhanu Bintang';
 });
 
 // Route untuk menampilkan NIM mahasiswa
 Route::get('/nim', function () {
-    return '5230411121';
+    return '5250411206';
 });
 
 // Route untuk menampilkan nama kelas
